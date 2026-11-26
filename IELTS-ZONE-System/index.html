@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS ZONE | Student Enrolment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOGIN SCREEN ================= -->
+
+<section id="loginScreen" class="login-screen">
+    <div class="login-card">
+        <div class="brand-logo">IELTS ZONE</div>
+        <p class="brand-subtitle">STUDENT ENROLMENT SYSTEM</p>
+
+        <h1>Staff Login</h1>
+        <p class="muted">Sign in to access your staff workspace.</p>
+
+        <form id="loginForm">
+            <label for="loginUsername">Username</label>
+            <input id="loginUsername" required placeholder="Enter username">
+
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" required placeholder="Enter password">
+
+            <button class="btn primary full" type="submit">SIGN IN</button>
+            <p id="loginError" class="error"></p>
+        </form>
+
+       
+
+        <p class="login-footer">Authorised IELTS ZONE staff only</p>
+    </div>
+</section>
+
+
+<!-- ================= MAIN APPLICATION ================= -->
+
+<div id="application" class="hidden">
+
+    <header class="topbar">
+        <div class="top-brand">
+            <span class="brand-symbol">IZ</span>
+            <div>
+                <strong>IELTS ZONE</strong>
+                <small>STUDENT ENROLMENT SYSTEM</small>
+            </div>
+        </div>
+
+        <div class="top-user">
+            <span id="currentRole">Administrator</span>
+            <span id="currentUser">Admin</span>
+            <button id="logoutButton" class="btn light">Log out</button>
+        </div>
+    </header>
+
+    <div class="app-layout">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+            <p class="nav-heading">MAIN MENU</p>
+
+            <button class="nav-link active" data-page="dashboard">▦ Dashboard</button>
+            <button class="nav-link" data-page="students">♙ Student Management</button>
+            <button class="nav-link" data-page="registration">＋ New Student Registration</button>
+            <button class="nav-link" data-page="placement">✎ Placement Tests</button>
+            <button class="nav-link" data-page="groups">▤ Group Management</button>
+            <button class="nav-link" data-page="payments">＄ Payment Management</button>
+            <button class="nav-link" data-page="followups">☏ Follow-up Management</button>
+
+            <p class="nav-heading">MANAGEMENT</p>
+
+            <button class="nav-link" data-page="reports">▥ Reports</button>
+            <button class="nav-link" data-page="logs">◷ Activity Logs</button>
+            <button class="nav-link" data-page="settings">⚙ Staff and Settings</button>
+        </aside>
+
+
+        <!-- ================= PAGE CONTENT ================= -->
+
+        <main id="pageContent" class="main-content">
+        </main>
+
+    </div>
+</div>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
